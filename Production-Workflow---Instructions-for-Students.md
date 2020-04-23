@@ -1,5 +1,5 @@
 
-****SCANNING:
+**SCANNING**
 * When you start a new flight, determine from the spread sheet the next flight to scan
 * Contact Ann to have her check if all prints are in house, or if prints are missing because they're checked out to patrons.
 * If prints are checked out, move to next flight on the spread sheet, and repeat.
@@ -14,7 +14,7 @@
 * Check focus of the finished scan
 * When re-sleeving, please avoid print sticking out of the sleeve if possible. It's ok when the sleeve is open at the bottom as static/friction seems sufficient for the print to stay in place and not drop out.
 
-****PROCESSING:
+**PROCESSING**
 * Look at the actual prints for reference. Compare the accession numbers marked on the original aerial print to the file name, make sure they match. Also, make sure all the prints that are supposed to be in the physical folder are actually there by checking against what the the label on the folder says.
 * Use Bridge to open file in Photoshop.
 * Straighten and crop to the image without leaving a border
